@@ -1,0 +1,10 @@
+move   lang              language
+moveif MIDILoaderThreads midi.loaderThreads
+moveif useMIDIThread     midi.usePlayThread
+move   width             render.width
+move   height            render.height
+move   background        render.background
+moveif usePFAColors      render.usePFAColors
+moveif resourcePack      render.resourcePack
+moveif font              render.font
+moveif updateBranch      updateChecker.branch

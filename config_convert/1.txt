@@ -1,0 +1,2 @@
+moveall
+move ui.lastFile files.midi

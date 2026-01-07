@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Main-Class: pipira.MIDIPlayer.MIDIPlayerMain
+Class-Path: .
+Splashscreen-Image: dont_change_me_pls.png
+Implementation-Title: development
+Implementation-Version: 1.7.2
+

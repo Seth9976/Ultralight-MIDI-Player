@@ -1,0 +1,3 @@
+moveall
+move render.overlay.fps.type render.overlay.statistics.render
+move render.overlay.desync.type render.overlay.statistics.desync

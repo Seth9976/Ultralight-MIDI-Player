@@ -1,0 +1,15 @@
+       -===- The UMP License Version 2 -===-
+
+Copyright 2017-2025 PipiraMine <https://twitter.com/PipiraMine>
+
+You are free to:
+1. Run this software
+2. Use images produced from this software.
+3. Buy me a Sushi or Yakiniku.
+
+Under following conditions:
+1. Must not be commercial use.
+2. Secrets must not be leaked or told to anyone.
+
+THIS SOFTWARE IS PROVIDED "AS IS" WITH NO WARRANTY AT ALL.
+Copyright holders are not liable.
